@@ -1424,7 +1424,7 @@ function applyAllTranslations() {
         if (document.getElementById('footer-quote')) document.getElementById('footer-quote').innerText = l.quote;
         if (document.getElementById('langBtn')) document.getElementById('langBtn').innerText = l.langBtn;
     }
-    
+    // ▼ 安插在這裡：刷新 hpCaption 說明文字 ▼ const hpCaption = document.getElementById('hpCaption'); if (hpCaption) { const captionText = hpCaption.getAttribute(`data-${lang}`); if (captionText) hpCaption.innerText = captionText; } // ▲ 安插到這裡 ▲
     // 刷新含有 .lang-txt 屬性的標籤文本
 document.querySelectorAll('.lang-txt').forEach(el => {
     const targetText = el.getAttribute(`data-${lang}`);
